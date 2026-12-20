@@ -2,6 +2,8 @@
 
 A modern EdTech landing page for **Vela Ai**, featuring an emerald-teal visual system, interactive product previews, responsive classroom showcases, a spotlight testimonial carousel, and accessible registration, walkthrough, and pricing dialogs.
 
+<img width="1920" height="1440" alt="shot 1x (1)" src="https://github.com/user-attachments/assets/611151af-ad78-4e80-8a6f-7a72d0233dc3" />
+
 ## Tech Stack
 
 - **Framework:** Next.js 15 (App Router) & React 19
