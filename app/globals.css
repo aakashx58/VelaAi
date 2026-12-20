@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+  --color-brand-50: #ECFDF5;
+  --color-brand-100: #D1FAE5;
+  --color-brand-200: #A7F3D0;
+  --color-brand-300: #6EE7B7;
+  --color-brand-400: #34D399;
+  --color-brand-500: #10B981;
+  --color-brand-600: #059669;
+  --color-brand-700: #047857;
+  --color-brand-800: #065F46;
+  --color-brand-900: #064E3B;
+  --color-brand-teal: #0D9488;
+}
+
+@layer utilities {
+  .accent-pill {
+    background: linear-gradient(180deg, #10B981 0%, #059669 52%, #047857 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.48),
+      inset 0 -2px 5px rgba(6, 78, 59, 0.25),
+      0 10px 24px -6px rgba(5, 150, 105, 0.5),
+      0 3px 8px -2px rgba(4, 120, 87, 0.3);
+  }
+
+  .accent-pill-hover:hover {
+    background: linear-gradient(180deg, #34D399 0%, #10B981 42%, #047857 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.58),
+      inset 0 -2px 5px rgba(6, 78, 59, 0.28),
+      0 12px 28px -5px rgba(5, 150, 105, 0.58),
+      0 4px 10px -2px rgba(4, 120, 87, 0.35);
+  }
+
+  .accent-card {
+    background: linear-gradient(160deg, #10B981 0%, #059669 44%, #0F766E 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.32),
+      0 20px 44px -16px rgba(4, 120, 87, 0.42);
+  }
+
+  .accent-kicker {
+    background: linear-gradient(180deg, #14B8A6 0%, #059669 58%, #047857 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.55),
+      0 8px 22px -4px rgba(13, 148, 136, 0.46),
+      0 0 0 4px rgba(16, 185, 129, 0.14);
+  }
+
+  .accent-bar-active {
+    background: linear-gradient(180deg, #047857 0%, #059669 48%, #2DD4BF 100%);
+    box-shadow:
+      0 10px 30px -4px rgba(5, 150, 105, 0.58),
+      0 0 18px 2px rgba(45, 212, 191, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+
+  .hero-glow-surface {
+    background:
+      radial-gradient(60% 72% at 50% 48%, rgba(4, 120, 87, 0.96) 0%, rgba(5, 150, 105, 0.85) 38%, rgba(16, 185, 129, 0.42) 68%, rgba(255, 255, 255, 0) 100%);
+  }
+
+  .footer-atmosphere {
+    background-color: #F4F5F6;
+    background-image:
+      radial-gradient(ellipse 36% 42% at 6% 42%, rgba(13, 148, 136, 0.72) 0%, rgba(16, 185, 129, 0.28) 46%, rgba(244, 245, 246, 0) 76%),
+      radial-gradient(ellipse 56% 58% at 74% 88%, rgba(4, 120, 87, 0.92) 0%, rgba(5, 150, 105, 0.78) 34%, rgba(13, 148, 136, 0.46) 60%, rgba(244, 245, 246, 0) 84%),
+      radial-gradient(ellipse 46% 36% at 32% 102%, rgba(16, 185, 129, 0.52) 0%, rgba(52, 211, 153, 0.22) 48%, rgba(244, 245, 246, 0) 78%),
+      radial-gradient(ellipse 40% 38% at 96% 96%, rgba(6, 95, 70, 0.75) 0%, rgba(13, 148, 136, 0.34) 48%, rgba(244, 245, 246, 0) 78%);
+  }
+
+  .prompt-glow {
+    background:
+      radial-gradient(60% 80% at 88% 72%, rgba(45, 212, 191, 0.22) 0%, rgba(16, 185, 129, 0.14) 38%, rgba(56, 189, 248, 0.12) 64%, rgba(255, 255, 255, 0) 90%),
+      #FFFFFF;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom WebKit Scrollbar — Vela Ai Emerald-Teal Theme */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F6F5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #34D399 0%, #059669 55%, #0D9488 100%);
+  border-radius: 9999px;
+  border: 2.5px solid #F4F6F5;
+  background-clip: padding-box;
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #10B981 0%, #047857 58%, #0F766E 100%);
+  border: 2px solid #ECFDF5;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(180deg, #059669 0%, #065F46 100%);
+  border: 2px solid #D1FAE5;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Matching Firefox scrollbar without overriding WebKit styling in Chromium */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #059669 #F4F6F5;
+  }
+}
+

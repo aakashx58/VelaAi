@@ -1,0 +1,6 @@
+{
+  "name": "Vela Ai",
+  "description": "Personalized AI tutoring, adaptive learning paths, and instant study tools built for modern learners and classrooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
